@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-campus-primary: #2563eb;
+  --color-campus-secondary: #0f172a;
+  --color-campus-accent: #06b6d4;
+}
